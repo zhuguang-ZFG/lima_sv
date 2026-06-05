@@ -1,0 +1,13 @@
+# Download output
+fonts/
+kvenjoy_fonts/
+dfm_output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
